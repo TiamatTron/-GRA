@@ -1,0 +1,225 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HTML5 drang and Drop Game | Sean Cruz, 2026</title>
+<script>
+function allowDrop(ev) {
+  ev.preventDefault();
+}
+
+function drag(ev) {
+  ev.dataTransfer.setData("text", ev.target.id);
+}
+
+function drop(ev) {
+  ev.preventDefault();
+  var data = ev.dataTransfer.getData("text");
+  ev.target.appendChild(document.getElementById(data));
+}
+</script>
+<style type="text/css">
+body {
+    margin: 0;
+    background-image: url(steel-diamond-plate-vector-industry-iron-floor-texture-background-metal-flooring-background_368471-609.png);
+}
+footer {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding-bottom: 10px;
+}
+header {
+    background-color: #000000;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 50px;
+}
+main {
+    width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 45% 15% 15% 15%;
+    gap: 16px;
+    padding: 16px;
+    background-repeat: no-repeat;
+    background-image: url(s-l1200.png);
+    background-position: 20% 52%;
+    background-size: auto 75%;
+}
+#drop1 #drag1 {
+    width: auto;
+    height: 96%;
+    margin-left: 31%;
+    margin-top: 13px;
+}
+#drop1 #drag6 {
+    width: auto;
+    margin-left: 105px;
+    margin-top: -24px;
+    height: 113%;
+}
+#drop1 #drag11 {
+    width: auto;
+    height: 100%;
+    margin-left: 32%;
+}
+#drop6 #drag2 {
+    width: auto;
+    transform: rotate(90deg);
+    margin-left: 18%;
+    height: 84%;
+    margin-top: 21px;
+}
+#drop6 #drag3 {
+    width: auto;
+    height: 84%;
+    transform: rotate(90deg);
+    margin-left: 18%;
+    margin-top: 16px;
+}
+#drop6 #drag7 {
+    width: auto;
+    transform: rotate(90deg);
+    margin-left: 18%;
+    margin-top: 17px;
+    height: 84%;
+}
+#drop6 #drag8 {
+    width: auto;
+    transform: rotate(90deg);
+    height: 84%;
+    margin-left: 18%;
+    margin-top: 17px;
+}
+#drop6 #drag12 {
+    width: auto;
+    transform: rotate(90deg);
+    height: 84%;
+    margin-left: 18%;
+    margin-top: 20px;
+}
+#drop6 #drag13 {
+    width: auto;
+    transform: rotate(90deg);
+    height: 84%;
+    margin-left: 18%;
+    margin-top: 20px;
+}
+#drop10 #drag4 {
+    width: auto;
+    height: 105%;
+    margin-left: 31%;
+    margin-top: 12px;
+}
+#drop10 #drag14 {
+    width: auto;
+    height: 105%;
+    margin-left: 30%;
+    margin-top: 5px;
+}
+#drop10 #drag9 {
+    width: auto;
+    height: 102%;
+    margin-left: 31%;
+    margin-top: 7px;
+}
+#drop14 #drag3 {
+    width: auto;
+    height: 84%;
+    transform: rotate(90deg);
+    margin-top: 34px;
+    margin-left: 18%;
+}
+#drop14 #drag8 {
+    width: auto;
+    transform: rotate(90deg);
+    height: 86%;
+    margin-left: 17%;
+    margin-top: 27px;
+}
+#drop14 #drag7 {
+    width: auto;
+    transform: rotate(90deg);
+    height: 86%;
+    margin-left: 17%;
+    margin-top: 27px;
+}
+#drop14 #drag13 {
+    width: auto;
+    transform: rotate(90deg);
+    height: 86%;
+    margin-left: 18%;
+    margin-top: 28px;
+}
+#drop14 #drag12 {
+    width: auto;
+	transform: rotate(90deg);
+    height: 86%;
+    margin-left: 18%;
+    margin-top: 28px;
+}
+#drop14 #drag2 {
+    width: auto;
+    transform: rotate(90deg);
+    height: 84%;
+    margin-left: 18%;
+    margin-top: 30px;
+}
+#drop18 #drag5 {
+    width: auto;
+    height: 132%;
+    margin-left: 31%;
+    margin-top: 24px;
+}
+#drop18 #drag10 {
+    width: auto;
+    height: 115%;
+    margin-left: 30%;
+    margin-top: 11px;
+}
+#drop18 #drag15 {
+    width: auto;
+    height: 115%;
+    margin-left: 18%;
+}
+div {
+    height: 200px;
+    background-color: rgba(0,0,0,0.22);
+}
+img {
+    width: 100%;
+    height: auto;
+}
+</style>
+</head>
+
+<body>
+<wrapper>
+  <header>Create your lightsaber hilt</header>
+  <main>
+    <div id="drop1" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="drop2" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="End 1.png" alt="" width="88" height="31" id="drag1" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop3" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="End 2.png" alt="" width="88" height="31" id="drag6" draggable="true" ondragstart="drag(event)"></div>
+<div id="drop4" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="End 3.png" alt="" width="88" height="31" id="drag11" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop6" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="drop7" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt 2.png" alt="" width="88" height="31" id="drag2" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop8" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt2 2.png" alt="" width="88" height="31" id="drag7" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop9" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt3 2.png" alt="" width="88" height="31" id="drag12" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop10" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="drop11" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt 4.png" alt="" width="88" height="31" id="drag4" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop12" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt2 4.png" alt="" width="88" height="31" id="drag9" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop13" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt3 4.png" alt="" width="88" height="31" id="drag14" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop14" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="drop15" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt 3.png" alt="" width="88" height="31" id="drag3" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop16" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt2 3.png" alt="" width="88" height="31" id="drag8" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop17" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt3 3.png" alt="" width="88" height="31" id="drag13" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop18" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="drop19" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt 5.png" alt="" width="88" height="31" id="drag5" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop20" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt2 5.png" alt="" width="88" height="31" id="drag10" draggable="true" ondragstart="drag(event)"></div>
+    <div id="drop21" ondrop="drop(event)" ondragover="allowDrop(event)"><img src="hilt3 5.png" alt="" width="88" height="31" id="drag15" draggable="true" ondragstart="drag(event)"></div>
+	</main>
+  <footer><p>&copy; 2026, Sean Cruz.</p>
+		<p>This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p></footer>
+</wrapper>
+</body>
+</html>
